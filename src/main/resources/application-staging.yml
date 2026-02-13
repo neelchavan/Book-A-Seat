@@ -3,5 +3,8 @@ spring:
     activate:
       on-profile: staging
 
-server:
-  port: 8080
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    open-in-view: false
